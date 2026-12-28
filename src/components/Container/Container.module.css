@@ -5,29 +5,12 @@
     background-color: #ffffff;
     border-radius: 16px;
     border: 1px solid #e5e7eb;
-  }
-  
-  .container__top-bar {
+}
+
+.container__top-bar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    margin-bottom: 24px;
-  }
-  
-  .container__cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px;
-  }
-  
-  .container__badge {
-    display: inline-block;
-    padding: 2px 8px;
-    font-size: 12px;
-    font-weight: 600;
-    border-radius: 999px;
-    background-color: rgba(0, 0, 0, 0.06);
-  }
-  
+}
