@@ -4,6 +4,7 @@ import { BookOrder } from './components/BookOrder/BookOrder';
 import { CardsControlled } from './components/CardsControlled/CardsControlled';
 import { CardsUncontrolled } from './components/CardsUncontrolled/CardsUncontrolled';
 import { Timer } from './components/Timer/Timer';
+import { Quotes } from './components/Quotes/Quotes';
 
 export function App() {
   return (
@@ -15,6 +16,7 @@ export function App() {
         <CardsUncontrolled />
         <BookOrder />
         <Timer />
+        <Quotes />
       </main>
     </>
   );
