@@ -1,16 +1,34 @@
-# React + Vite
+# Домашнее задание ч.1 по React (`eschool-26-2-react-1`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный проект на React + Vite, демонстрирующий работу с компонентами, состоянием (`useState`), рендерингом списков, контролируемыми и неконтролируемыми инпутами (`useRef`), а также сайд-эффектами (`useEffect`, таймеры и запросы к API с отменой через `AbortController`).
 
-Currently, two official plugins are available:
+## Функциональность
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. **Приветствие (`Container`, `Greeting`, `NameChangeButton`)** — случайный выбор имени при инициализации и смена имени без повторов по клику.
+2. **Заказ книг (`BookOrder`, `BookCard`, `DeliveryOptions`, `GiftSection`, `OrderSummary`)** — контролируемая форма заказа с расчётом итоговой стоимости, ветвлениями по типу книги и доставки, сбросом и предпросмотром отправленного заказа.
+3. **Карточки с фильтром (`CardsControlled`, `CardsUncontrolled`, `CardList`)** — живой поиск без учёта регистра с использованием контролируемого и неконтролируемого инпутов и возвратом фокуса после очистки.
+4. **Таймер (`Timer`, `TimerDisplay`, `TimerControls`)** — секундомер с запуском/остановкой и перемоткой на ±5 секунд.
+5. **Цитаты (`Quotes`, `QuoteCard`, `CategorySelect`)** — получение цитаты дня, случайной цитаты и цитат по категориям через прокси Vite.
 
-## React Compiler
+## Запуск проекта
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Установите зависимости:
+   ```bash
+   npm install
+   ```
 
-## Expanding the ESLint configuration
+2. Создайте файл `.env` в корне проекта на основе `.env.example`:
+   ```bash
+   cp .env.example .env
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Заполните переменные в `.env`:
+   - `API_NINJAS_KEY` — ваш бесплатный API-ключ из личного кабинета [API Ninjas](https://api-ninjas.com).
+   - `API_NINJAS_URL` — базовый адрес API (`https://api.api-ninjas.com`).
+
+   > Переменные задаются **без** префикса `VITE_`, чтобы ключ не попадал в клиентский бандл — запросы проксируются через сервер разработки Vite (`vite.config.js`).
+
+4. Запустите проект в режиме разработки:
+   ```bash
+   npm run dev
+   ```

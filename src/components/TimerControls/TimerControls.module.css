@@ -1,0 +1,47 @@
+.timer-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.timer-controls__btn {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    background-color: #f3f4f6;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.timer-controls__btn:hover:not(:disabled) {
+    background-color: #e5e7eb;
+}
+
+.timer-controls__btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+._primary {
+    color: #ffffff;
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+._primary:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+._danger {
+    color: #ffffff;
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+._danger:hover:not(:disabled) {
+    background-color: #b91c1c;
+}

@@ -1,0 +1,108 @@
+.book-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+.book-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.book-card__title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.book-card__author {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.book-card__price {
+    font-weight: 600;
+    font-size: 15px;
+    color: #111827;
+    white-space: nowrap;
+}
+
+.book-card__controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.book-card__group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 13px;
+}
+
+.book-card__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.book-card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 1px solid #f3f4f6;
+}
+
+.book-card__counter {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.book-card__counter-btn {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #f9fafb;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.book-card__counter-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.book-card__qty {
+    min-width: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.book-card__reset-btn {
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #6b7280;
+    background: transparent;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.book-card__reset-btn:hover {
+    color: #111827;
+    border-color: #d1d5db;
+}

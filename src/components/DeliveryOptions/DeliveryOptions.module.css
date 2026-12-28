@@ -1,0 +1,46 @@
+.delivery {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+.delivery__title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.delivery__methods {
+    display: flex;
+    gap: 16px;
+}
+
+.delivery__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.delivery__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.delivery__input,
+.delivery__select {
+    width: 100%;
+    max-width: 420px;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
